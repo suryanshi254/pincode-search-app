@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>PIN Code Lookup</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>PIN Code Lookup</h1>
+      <div class="search-box">
+        <label for="pincode">Enter PIN Code</label>
+
+        <div class="input-group">
+          <input
+            type="text"
+            id="pincode"
+            maxlength="6"
+            placeholder="Enter 6-digit PIN Code"
+          />
+
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="error" class="error"></p>
+      </div>
+
+      <div id="resultsSection" class="hidden">
+        <h2>
+          Total Results:
+          <span id="resultCount">0</span>
+        </h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>District</th>
+              <th>State</th>
+            </tr>
+          </thead>
+          <tbody id="resultBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
